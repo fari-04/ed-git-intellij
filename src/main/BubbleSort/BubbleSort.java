@@ -2,7 +2,7 @@
  * Este programa sirve para ordenar numeros enteros de
  *  menor a mayor utilizando el metodo de Bubble Sort
  *
- * @author Felipe Ramirez
+ * @author  Felipe Ramirez
  * @version 1.0
  *
  */
